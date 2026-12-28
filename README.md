@@ -30,8 +30,8 @@
 
 ## GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=hoffnerz&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100&icon_color=ffd100)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hoffnerz&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100)
+![Stats](https://github-readme-stats-fast.vercel.app/api?username=hoffnerz&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100&icon_color=ffd100)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hoffnerz&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100)
 
 ## Links
 
