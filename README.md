@@ -1,3 +1,5 @@
+![Victor Hoffner](banner.png)
+
 # Victor Hoffner
 
 **Técnico em Informática pelo IFMS** (Campo Grande/MS), com foco em **redes de computadores, infraestrutura, back-end e front-end**. Também pesquisador: faço parte do **VOX**, jornal estudantil do NuAR/IFMS.
@@ -25,6 +27,11 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=hoffnerz&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100&icon_color=ffd100)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hoffnerz&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0e&title_color=ffd100)
 
 ## Links
 
