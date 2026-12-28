@@ -1,6 +1,6 @@
 # Victor Hoffner
 
-**Técnico em Informática pelo IFMS** (Campo Grande/MS), com foco em **redes de computadores, infraestrutura e suporte de TI**. Também pesquisador: faço parte do **VOX**, jornal estudantil do NuAR/IFMS.
+**Técnico em Informática pelo IFMS** (Campo Grande/MS), com foco em **redes de computadores, infraestrutura, back-end e front-end**. Também pesquisador: faço parte do **VOX**, jornal estudantil do NuAR/IFMS.
 
 🏆 **1º lugar na MOSTRATEC Liberato 2026** (Educação e Humanidades) · 2º lugar na fecINTEC 2024 e 2025
 📄 Artigo publicado na *Revista Nova Paideia/RIEP* (v. 8, n. 3, 2026) — [DOI 10.36732/riep.v8i3.829](https://doi.org/10.36732/riep.v8i3.829)
@@ -8,13 +8,12 @@
 ## O que eu faço
 
 - 🌐 **Redes**: configuração de roteadores e protocolos de roteamento (RIPv2) em laboratórios Cisco Packet Tracer, conectividade entre segmentos
-- 🛠️ **Suporte e infraestrutura**: hardware, sistemas operacionais, atendimento ao usuário
-- 💻 **Desenvolvimento web**: Node.js, EJS, PHP e JavaScript com arquitetura MVC; Java
+- 🏗️ **Infraestrutura**: hardware, sistemas operacionais e ambientes de rede
+- 💻 **Back-end e front-end**: Node.js, EJS, PHP e JavaScript com arquitetura MVC; Java
 
 ## Projetos em destaque
 
 - [sitenuartestehomolog](https://github.com/hoffnerz/sitenuartestehomolog) — site do NuAR/IFMS em Node.js + EJS (MVC)
-- [sitecorretora](https://github.com/hoffnerz/sitecorretora) — site de corretora em Node.js + EJS (MVC)
 - [tetris2](https://github.com/hoffnerz/tetris2) — Tetris em Java
 - [trabalhoweb2b](https://github.com/hoffnerz/trabalhoweb2b) — aplicação web em PHP (MVC)
 
