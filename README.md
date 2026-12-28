@@ -15,6 +15,7 @@
 
 ## Projetos em destaque
 
+- [labs-redes-cisco](https://github.com/hoffnerz/labs-redes-cisco) — laboratórios de redes no Cisco Packet Tracer (roteamento RIPv2, topologias entre cidades)
 - [sitenuartestehomolog](https://github.com/hoffnerz/sitenuartestehomolog) — site do NuAR/IFMS em Node.js + EJS (MVC)
 - [tetris2](https://github.com/hoffnerz/tetris2) — Tetris em Java
 - [trabalhoweb2b](https://github.com/hoffnerz/trabalhoweb2b) — aplicação web em PHP (MVC)
